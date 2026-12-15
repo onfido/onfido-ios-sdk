@@ -6,6 +6,13 @@ and the SDK adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.html)
 
 **Note**: When any of the string translations change, it will result in a MINOR version change. As a result, you are responsible for ensuring the correct layout if you are using custom translations.  You can find more documentation on language localization [here](https://documentation.onfido.com/sdk/ios/#language-localization)
 
+## [35.0.1] - 2026-12-08
+
+### Fixed
+
+- Fixed a freeze that could terminate the app when going back from a Studio web step to the document confirmation screen
+- Fixed a crash on iOS 27.2 when the NFC scan screen was shown in a flow presented as a form sheet
+
 ## [35.0.0] - 2026-11-19
 
 ### Added
